@@ -1,3 +1,5 @@
+> Fixtures in the full guide · [English](https://github.com/lamoda/gonkey/wiki/README#fixtures) · [Русский](https://github.com/lamoda/gonkey/wiki/README-ru#фикстуры)
+
 To seed the DB before the test, gonkey uses fixture files.
 
 - You can use schema in PostreSQL: schema.table_name

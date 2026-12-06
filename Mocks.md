@@ -1,3 +1,5 @@
+> Mocks in the full guide · [English](https://github.com/lamoda/gonkey/wiki/README#mocks) · [Русский](https://github.com/lamoda/gonkey/wiki/README-ru#моки)
+
 In order to imitate responses from external services, use mocks.
 
 A mock is a web server that is running on-the-fly, and is populated with certain logic before the execution of each test. The logic defines what the server responses to a certain request. It's defined in the test file.
